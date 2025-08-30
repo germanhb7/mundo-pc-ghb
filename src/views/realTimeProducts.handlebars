@@ -1,0 +1,58 @@
+<section class="panel">
+  <h2 class="h2">Productos en tiempo real</h2>
+  <p class="muted">Cada alta o baja se refleja automáticamente mediante WebSockets (Socket.io).</p>
+
+  <div class="two-col">
+    <form id="createForm" class="card form">
+      <h3 class="h3">Crear producto</h3>
+      <label>Título
+        <input name="title" placeholder="Ej: Teclado tenkeyless" required />
+      </label>
+      <label>Descripción
+        <textarea name="description" placeholder="Breve descripción"></textarea>
+      </label>
+      <label>Código
+        <input name="code" placeholder="PERI-XXX-000" />
+      </label>
+      <div class="row">
+        <label>Precio (ARS)
+          <input type="number" name="price" min="0" step="1" required />
+        </label>
+        <label>Stock
+          <input type="number" name="stock" min="0" step="1" value="0" />
+        </label>
+      </div>
+      <label>Categoría
+        <input name="category" value="Periféricos" />
+      </label>
+      <label>Thumbnails (URLs separadas por coma)
+        <input name="thumbnails" placeholder="https://..." />
+      </label>
+      <div class="row end">
+        <button class="btn" type="submit">Crear</button>
+        <button class="btn ghost" type="reset">Limpiar</button>
+      </div>
+      <p class="mini muted" id="createMsg"></p>
+    </form>
+
+    <form id="deleteForm" class="card form">
+      <h3 class="h3">Eliminar producto</h3>
+      <label>ID
+        <input name="id" placeholder="Ej: KB-ABCD" required />
+      </label>
+      <div class="row end">
+        <button class="btn danger" type="submit">Eliminar</button>
+        <button class="btn ghost" type="reset">Limpiar</button>
+      </div>
+      <p class="mini muted" id="deleteMsg"></p>
+    </form>
+  </div>
+
+  <div class="list">
+    <h3 class="h3">Listado en vivo</h3>
+    <ul id="productList" class="grid"></ul>
+  </div>
+</section>
+
+<script src="/socket.io/socket.io.js"></script>
+<script src="/public/js/realtime.js"></script>
