@@ -1,4 +1,3 @@
-// Productos en memoria (periféricos de PC)
 const store = [
   {
     id: "KB-001",
@@ -9,7 +8,7 @@ const store = [
     status: true,
     stock: 20,
     category: "Periféricos",
-    thumbnails: [""]
+    thumbnails: ["https://i.imgur.com/GsgUkjd.png"]
   },
   {
     id: "MS-002",
@@ -20,7 +19,7 @@ const store = [
     status: true,
     stock: 35,
     category: "Periféricos",
-    thumbnails: [""]
+    thumbnails: ["https://i.imgur.com/oV9TUvx.png"]
   },
   {
     id: "HD-003",
@@ -31,7 +30,7 @@ const store = [
     status: true,
     stock: 15,
     category: "Audio",
-    thumbnails: [""]
+    thumbnails: ["https://i.imgur.com/wxgRMx6.png"]
   }
 ];
 

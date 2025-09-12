@@ -1,28 +1,39 @@
-<section class="panel">
-  <h2 class="h2">Catálogo actual</h2>
-  <div class="grid">
-    {{#each products}}
-      <article class="card">
-        <div class="thumb">
-          {{#if thumbnails.[0]}}
-            <img src="{{thumbnails.[0]}}" alt="{{title}}" />
-          {{else}}
-            <div class="placeholder">IMG</div>
-          {{/if}}
-        </div>
-        <div class="card-body">
-          <h3 class="h3">{{title}}</h3>
-          <p class="desc">{{description}}</p>
-          <div class="meta">
-            <span class="badge">{{category}}</span>
-            <span class="price">{{money price}}</span>
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>Mundo PC</title>
+  <!-- ✅ Aquí va tu CSS -->
+  <link rel="stylesheet" href="/public/css/styles.css">
+</head>
+<body>
+  <section class="panel">
+    <h2 class="h2">Catálogo actual</h2>
+    <div class="grid">
+      {{#each products}}
+        <article class="card">
+          <div class="thumb">
+            {{#if thumbnails.[0]}}
+              <img src="{{thumbnails.[0]}}" alt="{{title}}" />
+            {{else}}
+              <div class="placeholder">IMG</div>
+            {{/if}}
           </div>
-          <div class="mini">ID: <code>{{id}}</code> • Stock: {{stock}}</div>
-        </div>
-      </article>
-    {{/each}}
-  </div>
-  <div class="cta">
-    <a class="btn" href="/realtimeproducts">Ir a productos en tiempo real</a>
-  </div>
-</section>
+          <div class="card-body">
+            <h3 class="h3">{{title}}</h3>
+            <p class="desc">{{description}}</p>
+            <div class="meta">
+              <span class="badge">{{category}}</span>
+              <span class="price">{{money price}}</span>
+            </div>
+            <div class="mini">ID: <code>{{id}}</code> • Stock: {{stock}}</div>
+          </div>
+        </article>
+      {{/each}}
+    </div>
+    <div class="cta">
+      <a class="btn" href="/realtimeproducts">Ir a productos en tiempo real</a>
+    </div>
+  </section>
+</body>
+</html>
